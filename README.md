@@ -1,3 +1,15 @@
+<!-- repository-notice:start -->
+> **本分支简介**：多种 coding agent 的本地人设与提示词配置工具，提供 CLI 和 Web 控制台。
+>
+> **来源**：本仓库分支来自 [ZiChuanLan/agent-purge](https://github.com/ZiChuanLan/agent-purge)，保留原作者和贡献者署名；与各执行器和模型服务商无默认隶属或背书关系。
+>
+> **许可**：沿用 [MIT](LICENSE)，分发时保留版权与许可声明。
+>
+> **免责声明**：提示词和配置变更可能影响模型行为，启用的人设会随宿主请求发送给模型服务。请备份配置、保管密钥并审核输出；本工具不保证模型行为或所有宿主版本的兼容性。内容按“现状”提供，不作担保；保证排除与责任范围以适用法律及已有许可为准，不排除法定责任，也不增加与许可证冲突的限制。权利问题可通过[维护者 GitHub 主页](https://github.com/wuyaomin248-stack)联系。
+<!-- repository-notice:end -->
+
+---
+
 <div align="center">
 
 # agent-purge
